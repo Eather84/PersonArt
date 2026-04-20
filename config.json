@@ -1,0 +1,82 @@
+{
+    "site_title": "PersonArt",
+    "hero_title": "Art by PersonArt",
+    "hero_subtitle": "Digital Artist & Designer",
+    "home": {
+        "cover_image": "assets\/home\/1775897215_gemini-3.1-flash-image-preview_nano-banana-2__a_Am_liore_cette_image.png",
+        "intro_title": "Portfolio & Expériences Visuelles",
+        "intro_text": "Bienvenue dans mon univers. Ici, chaque œuvre est une exploration — entre émotion, technique et narration visuelle.",
+        "about_title": "Mon Univers Créatif",
+        "about_cards": [
+            {
+                "icon": "🎨",
+                "title": "Digital Painting",
+                "text": "Création d'œuvres numériques atmosphériques : fantasy, portraits, paysages, et scènes narratives."
+            },
+            {
+                "icon": "📐",
+                "title": "Logo & Branding",
+                "text": "Identités visuelles minimalistes et impactantes, adaptées aux marques et projets créatifs."
+            },
+            {
+                "icon": "👥",
+                "title": "Character Design",
+                "text": "Personnages uniques, silhouettes fortes, expressions et style cohérents pour vos univers."
+            }
+        ],
+        "zigzag": [
+            {
+                "image": "assets\/home\/1775897148_a-case-from-a-belgian-comic-strip-showing-a-fantas.jpeg",
+                "title": "Approche artistique",
+                "text": "Je combine narration, composition et couleur pour créer des pièces qui laissent une empreinte."
+            },
+            {
+                "image": "assets\/home\/1775897156_VampiGirl.png",
+                "title": "Processus",
+                "text": "Du croquis aux finitions : itération, détails, et cohérence visuelle."
+            },
+            {
+                "image": "assets\/home\/1775897170_myimageupscaler_quick_a-girl-watching-beautiful-landscape-anime-style-an_4_.png",
+                "title": "Collaboration",
+                "text": "Brief clair, échanges rapides, livrables propres — une démarche semi‑pro et efficace."
+            }
+        ],
+        "cta_title": "",
+        "cta_text": "",
+        "cta_badge": "Inspiration · Créativité · Artistique",
+        "cta_stats": [
+            {
+                "icon": "✦",
+                "label": "Sélection soignée"
+            },
+            {
+                "icon": "⚡",
+                "label": "Réponse rapide"
+            },
+            {
+                "icon": "🎯",
+                "label": "Brief clair"
+            }
+        ],
+        "cta_primary_label": "Envoyer un message",
+        "cta_secondary_label": "Voir les œuvres"
+    },
+    "admin_login_key": "Farlight84",
+    "admin_password": "admin2026",
+    "theme": {
+        "name": "original",
+        "mode": "dark"
+    },
+    "legal": {
+        "publisher_name": "PersonArt",
+        "publisher_role": "Artiste \/ Éditeur du site",
+        "contact_email": "contact@exemple.com",
+        "location": "Madagascar",
+        "hosting": "Local (WampServer)",
+        "intellectual_property": "Toutes les œuvres et contenus présentés sur ce site sont protégés par le droit d’auteur. Toute reproduction, représentation, modification ou diffusion sans autorisation écrite est interdite.",
+        "liability": "Les informations présentées sur ce site sont fournies à titre informatif. L’éditeur ne saurait être tenu responsable d’un mauvais usage des contenus ou d’éventuelles interruptions du service.",
+        "personal_data": "Aucun compte n’est requis. Les données transmises via le formulaire de contact sont utilisées uniquement pour répondre aux messages et ne sont pas cédées à des tiers.",
+        "cookies": "Le site utilise des cookies techniques (session admin) et peut utiliser le stockage local du navigateur pour limiter les 'j’aime' à une seule action par œuvre sur un même appareil.",
+        "credits": "Design & développement : PersonArt (template PersonArt Beta)."
+    }
+}
